@@ -91,7 +91,7 @@ init_diagram: |
     svc-netbox -> legacy-services
   }
   Base Images: {
-    "baseimage-alpine:3.23"
+    "baseimage-alpine:3.24"
   }
   "netbox:latest" <- Base Images
 # changelog
