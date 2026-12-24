@@ -169,7 +169,7 @@ referencing                0.37.0            python
 requests                   2.34.2            python                   
 requests-oauthlib          2.0.0             python                   
 rich                       15.0.0            python                   
-rpds-py                    2026.9.1          python                   
+rpds-py                    2026.12.2         python                   
 rq                         2.12.0            python                   
 scanelf                    1.3.9-r1          apk                      
 setuptools                 84.2.1            python                   
